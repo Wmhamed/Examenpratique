@@ -1,0 +1,53 @@
+/* ===== STYLE GENERAL ===== */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* ===== HERO SECTION ===== */
+.hero {
+    background: url("image.jpg") no-repeat center center/cover;
+    height: 620px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    text-align: center;
+}
+
+.hero h1 {
+    font-size: 48px;
+    font-weight: bold;
+}
+
+.hero .btn {
+    padding: 10px 25px;
+    font-size: 18px;
+}
+
+/* ===== ABOUT SECTION ===== */
+#about {
+    background-color: #f8f9fa;
+}
+
+#about h2 {
+    font-weight: bold;
+}
+
+/* ===== SERVICES SECTION ===== */
+#services .card {
+    transition: 0.3s;
+}
+
+#services .card:hover {
+    transform: scale(1.05);
+}
+
+/* ===== CONTACT SECTION ===== */
+#contact h2 {
+    font-weight: bold;
+}
+
+/* ===== FOOTER ===== */
+footer {
+    font-size: 14px;
+}
